@@ -14,9 +14,7 @@ Abre `index.html` en un navegador. El sitio usa HTML, CSS y JavaScript con recur
 
 ## GitHub Pages
 
-El [flujo de publicación](.github/workflows/deploy.yml) se ejecuta al subir cambios a `main` o al iniciarlo manualmente desde GitHub Actions. Requiere que GitHub Actions esté seleccionado como origen de GitHub Pages.
-
-El flujo publica `index.html`, `style.css`, `christmas.js`, `favicon.svg` y `assets/`. Ajusta la URL canónica y la imagen de vista previa al dominio de despliegue.
+El sitio está preparado para publicarse directamente desde la raíz de la rama `main`.
 
 ## Recursos
 
