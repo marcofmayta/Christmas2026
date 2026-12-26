@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Merry Christmas 2026 — Marco Mayta</title>
+    <meta name="theme-color" content="#050F19" />
+    <meta
+      name="description"
+      content="A Christmas greeting inspired by the light of Bethlehem, the Holy Family and the hope that began in a humble manger."
+    />
+    <link rel="canonical" href="https://marcofmayta.github.io/Christmas2026/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Merry Christmas 2026 — Marco Mayta" />
+    <meta
+      property="og:description"
+      content="A Christmas greeting inspired by the light of Bethlehem, the Holy Family and the hope that began in a humble manger."
+    />
+    <meta property="og:url" content="https://marcofmayta.github.io/Christmas2026/" />
+    <meta property="og:image" content="https://marcofmayta.github.io/Christmas2026/assets/images/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="The Light of Bethlehem — A Christmas message for you"
+    />
+    <meta name="twitter:image" content="https://marcofmayta.github.io/Christmas2026/assets/images/og-image.jpg" />
+    <link rel="icon" href="./favicon.svg" />
+    <link rel="preload" as="image" href="./assets/images/sky.webp" />
+    <link
+      rel="preload"
+      href="./assets/fonts/cormorant-garamond-latin-400-italic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main
+      data-scene="5"
+      data-state="loading"
+      aria-label="The Light of Bethlehem — A Christmas message for you"
+    >
+      <div class="world" aria-hidden="true">
+        <div id="sky"></div>
+        <div id="town"></div>
+      </div>
+      <div class="portrait">
+        <noscript>
+          <img
+            id="family"
+            alt="Mary and Joseph watching over the newborn Jesus"
+            src="./assets/images/nativity.webp"
+          />
+        </noscript>
+      </div>
+      <canvas aria-hidden="true"></canvas>
+      <header hidden>
+        <label
+          ><svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <ellipse cx="12" cy="12" rx="4" ry="9" />
+            <path d="M3 12h18" /></svg
+          ><span id="code"></span
+          ><svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5" /></svg
+          ><select id="lang"></select
+        ></label>
+        <button id="music" hidden>
+          <svg viewBox="0 0 24 24">
+            <path d="M3 9h4l6-5v16l-6-5H3zM17 9q3 3 0 6m3-9q6 6 0 12" />
+            <path id="mute" d="M2 2l20 20" />
+          </svg>
+        </button>
+      </header>
+      <button
+        id="star"
+        class="spark"
+        aria-label="Star of Bethlehem"
+        disabled
+      ></button>
+      <section id="intro" hidden>
+        <h1></h1>
+        <p></p>
+        <i class="divider"></i><em></em>
+      </section>
+      <button id="follow" hidden><i class="spark"></i><span></span></button>
+
+      <section id="card" aria-live="polite">
+        <h2>Merry Christmas</h2>
+        <p>Glory to God in the highest,<br />and on earth peace.</p>
+        <em>Luke 2:14</em>
+        <div>
+          <button id="letter" aria-haspopup="dialog" disabled>
+            <strong>Marco Mayta</strong>
+            <svg hidden viewBox="0 0 32 24" aria-hidden="true">
+              <rect x="1" y="2" width="30" height="20" rx="2" />
+              <path d="M2 3l14 11L30 3M2 21l10-10m18 10L20 11" />
+            </svg>
+          </button>
+        </div>
+        <small>2026</small>
+        <footer hidden>
+          <button id="again">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 10a8 8 0 1 1 1 7M4 4v6h6" /></svg
+            ><span></span>
+          </button>
+          <button id="share">
+            <svg viewBox="0 0 24 24">
+              <path d="M12 15V2m-5 5 5-5 5 5M5 10H3v11h18V10h-2" /></svg
+            ><span></span>
+          </button>
+        </footer>
+      </section>
+      <div id="notice" role="status"></div>
+      <dialog aria-labelledby="verse">
+        <button id="close">
+          <svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></svg>
+        </button>
+        <blockquote id="verse"></blockquote>
+        <cite></cite>
+        <article id="note" hidden>
+          <img id="portrait" width="916" height="815" alt="Marco Mayta" />
+          <div>
+            <h2 id="dear"></h2>
+            <p></p>
+            <em></em>
+            <p></p>
+            <strong>Marco Mayta</strong>
+          </div>
+        </article>
+      </dialog>
+    </main>
+    <script defer src="./christmas.js"></script>
+  </body>
+</html>
